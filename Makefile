@@ -5,7 +5,7 @@ themes/binario/node_modules:
 
 serve: themes/binario/node_modules
 	docker run -u $(shell id -u):$(shell id -g) -it --rm -p 1313:1313 -v "$$PWD:/src" \
-		hugomods/hugo:base-0.145.0 \
+		hugomods/hugo:base-0.165.0 \
 		hugo server --buildFuture --buildDrafts --bind 0.0.0.0
 
 pages: themes/binario/node_modules

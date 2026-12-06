@@ -1,6 +1,6 @@
 ---
 baseURL: "https://swr.ght1pc9kc.fr/"
-languageCode: "fr-fr"
+locale: "fr-fr"
 defaultContentLanguage: "fr"
 
 title: "Star Wars Redemption - JDRA"
